@@ -5,3 +5,5 @@ Chào mừng bạn đến với GitHub của mình! Đây là nơi mình chia s�
 🌱 Mình luôn sẵn sàng học hỏi và kết nối với cộng đồng.
 
 ✨ Ghé xem các repository của mình nhé — cảm ơn bạn đã ghé thăm!
+
+[![Hung Pham's GitHub stats](https://github-stats-extended.vercel.app/api?username=shylenien)](https://github.com/stats-organization/github-stats-extended)
